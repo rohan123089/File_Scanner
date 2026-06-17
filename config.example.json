@@ -1,0 +1,9 @@
+{
+  "gemini_api_key": "YOUR_GEMINI_API_KEY_HERE",
+  "folders_to_scan": [
+    "C:\\Users\\Rohan Waghray\\Downloads",
+    "C:\\Users\\Rohan Waghray\\Desktop"
+  ],
+  "destination_root": "C:\\Users\\Rohan Waghray\\Organized",
+  "old_installer_days": 90
+}
